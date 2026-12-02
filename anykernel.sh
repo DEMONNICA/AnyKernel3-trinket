@@ -4,7 +4,7 @@
 ### AnyKernel setup
 # global properties
 properties() { '
-kernel.string=FloppyKernel v1.2| @Flopster101
+kernel.string=DEMONITY v6.6.6.1 | based on FloppyKernel by @Flopster101
 do.devicecheck=1
 do.modules=0
 do.systemless=1
